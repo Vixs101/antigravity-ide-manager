@@ -44,7 +44,7 @@ Understanding the path layouts for the editor data, configurations, and the back
 ### Setup Steps
 1. Clone this repository or copy the manager script to your directory:
    ```bash
-   git clone <repository_url> ~/Documents/antigravity-ide-manager
+   git clone https://github.com/Vixs101/antigravity-ide-manager ~/Documents/antigravity-ide-manager
    cd ~/Documents/antigravity-ide-manager
    ```
 2. Make the script executable:
